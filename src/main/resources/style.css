@@ -39,3 +39,37 @@
 .button:hover {
     -fx-background-color: #a93226;
 }
+
+.add-book-bg {
+   -fx-background-color: #1e3a5f;
+}
+.add-book-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 28px;
+}
+
+.add-book-subtitle{
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 23px;
+
+}
+
+.add-book-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+
+}
+
+.add-book-btn {
+    -fx-background-color: #16a34a;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+}
+
+.go-back-btn {
+ -fx-background-color: gray;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+}
