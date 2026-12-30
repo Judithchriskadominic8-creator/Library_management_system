@@ -1,0 +1,41 @@
+.dashboard-bg {
+    -fx-background-color: #b9c9de;
+}
+
+.sidebar-bg {
+    -fx-background-image: url("dashboard-bg.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+.label {
+    -fx-text-fill: #1a2a44;
+}
+
+.card {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(208,215,227,0.9);
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.20), 12, 0, 0, 4);
+    -fx-cursor: hand;
+}
+
+.card:hover {
+    -fx-background-color: white;
+    -fx-border-color: #7aa2d6;
+}
+
+.button {
+    -fx-background-color: #c0392b;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #a93226;
+}
