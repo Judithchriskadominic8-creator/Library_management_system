@@ -73,3 +73,27 @@
     -fx-font-weight: bold;
     -fx-background-radius: 8px;
 }
+
+.add-memeber-bg{
+ -fx-background-color: #1e3a5f;
+}
+
+
+.add-member-heading{
+    -fx-text-fill: #ffffff;
+       -fx-font-size: 28px;
+
+}
+
+.add-member-label{
+    -fx-background-color:black;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-font-size: 20px;
+}
+
+.add-member-btn{
+-fx-background-color:green;
+
+}
